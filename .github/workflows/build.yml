@@ -1,0 +1,29 @@
+name: Build Geode Android64
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-android:
+    runs-on: ubuntu-latest
+    env:
+      GEODE_SDK: ${{ runner.temp }}/geode
+    steps:
+      - name: Checkout repo
+        uses: actions/checkout@v4
+
+      - name: Setup Geode CLI
+        uses: geode-sdk/setup-geode@v1
+        with:
+          version: v6.2.0
+
+      - name: Build for Android64
+        run: geode build --platform android64
+
+      - name: Upload .geode artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: gd-autodecor-android64
+          path: build/*.geode
