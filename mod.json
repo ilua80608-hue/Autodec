@@ -1,0 +1,16 @@
+{
+	"geode": "6.2.0",
+	"gd": {
+		"win": "2.2091",
+		"android": "2.2091"
+	},
+	"version": "v1.0.0",
+	"id": "user.gd_autodecor",
+	"name": "GD Auto Decor",
+	"developer": "You",
+	"description": "Applies Congregation, Slaughterhouse, Deadlocked, XStep, Nullscapes and more styles to blocks, slopes, orbs, spikes and saws.",
+	"tags": ["editor", "decor"],
+	"resources": {
+		"sprites": []
+	}
+}
